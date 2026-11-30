@@ -185,7 +185,7 @@
 "电池电压" = "Voltaje de batería";
 "留空为无" = "Vacío = Ninguno";
 "监听" = "Monitor";
-"目标呼号 (如 BG9KJD-7)" = "Indicativo destino (ej. EA1ABC-7)";
+"目标呼号 (如 NOCALL-7)" = "Indicativo destino (ej. EA1ABC-7)";
 "直发" = "Directo";
 "离线保存" = "Guardar offline";
 "离线编辑模式：所有修改自动保存在本地，连接蓝牙后可一键写入电台。" = "Edición offline: los cambios se guardan localmente para escribirlos al conectar.";

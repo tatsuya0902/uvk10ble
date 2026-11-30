@@ -1,3 +1,3 @@
-/* zh-Hans InfoPlist.strings */
-"NSBluetoothAlwaysUsageDescription" = "用于通过低功耗蓝牙 (BLE) 连接 UV-K10 Pro 电台进行状态监控、写频、设置同步与 APRS 帧收发。";
-"NSLocationWhenInUseUsageDescription" = "用于在 APRS 地图定位、向电台同步手机坐标以及计算业余无线电卫星过境与多普勒频移。";
+/* en InfoPlist.strings */
+"NSBluetoothAlwaysUsageDescription" = "Used to connect to your UV-K10 Pro radio via Bluetooth Low Energy (BLE) for status monitoring, channel programming, settings sync, and APRS frame transmission and reception.";
+"NSLocationWhenInUseUsageDescription" = "Used to show your position on the APRS map, sync phone GPS coordinates to the radio, and calculate amateur radio satellite passes and Doppler shift.";

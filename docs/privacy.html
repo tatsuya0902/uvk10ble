@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UV-K10 Pro — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #0071e3;
+      --border: #d2d2d7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #98989d;
+        --accent: #0a84ff;
+        --border: #38383a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 600;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 { font-size: 18px; margin: 26px 0 10px; }
+    p, li { font-size: 15px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="lang-bar" aria-label="Language switcher">
+      <button class="lang-btn" data-target="en">English</button>
+      <button class="lang-btn" data-target="zh-Hans">简体中文</button>
+      <button class="lang-btn" data-target="zh-Hant">繁體中文</button>
+      <button class="lang-btn" data-target="ja">日本語</button>
+      <button class="lang-btn" data-target="fr">Français</button>
+      <button class="lang-btn" data-target="es">Español</button>
+    </nav>
+
+    <main class="card">
+      <!-- ENGLISH -->
+      <article data-lang="en">
+        <h1>Privacy Policy</h1>
+        <div class="meta">App: UV-K10 Pro (UVK10 BLE) &middot; Effective Date: November 30, 2026</div>
+        <p><strong>UV-K10 Pro</strong> is a native iOS Bluetooth Low Energy (BLE) companion application for the Quansheng UV-K10 Pro amateur radio transceiver. We respect your privacy and designed the app to operate with minimal data access, no user accounts, no advertisements, and no third-party tracking SDKs.</p>
+
+        <h2>1. Information Accessed &amp; How It Is Used</h2>
+        <ul>
+          <li><strong>Precise Location (When In Use):</strong> Used strictly for app functionality—centering the APRS map, computing amateur radio satellite passes and Doppler shift, setting regional APRS-IS map filters, and syncing your phone's GPS coordinates to your UV-K10 Pro radio over BLE when you initiate sync or send an APRS position beacon. Location data is never used for advertising or cross-app tracking.</li>
+          <li><strong>Bluetooth (BLE):</strong> Used exclusively to discover, connect to, and communicate with your UV-K10 Pro transceiver for channel programming, settings synchronization, time/location sync, read-only flash backup, and AX.25/APRS packet exchange. Background Bluetooth (<code>bluetooth-central</code>) is used only to keep an active radio link alive during long read-only backups and incoming APRS frame reception.</li>
+          <li><strong>Network Access:</strong> Used only when you connect to public amateur radio APRS-IS servers (to view nearby stations or gate RF packets) or download public satellite TLE orbital elements.</li>
+        </ul>
+
+        <h2>2. Data Storage &amp; Retention</h2>
+        <p>All radio channels, settings, APRS station caches, communication logs, and read-only flash backups are stored locally on your iPhone. We do not operate any central server that collects or stores your personal data. You can delete cached data or uninstall the app at any time to remove all local files.</p>
+
+        <h2>3. Third-Party Sharing &amp; Tracking</h2>
+        <p>We do not sell, rent, or share your personal information with data brokers, advertisers, or analytics providers. If you choose to transmit an APRS position beacon or enable APRS-IS iGate with your amateur radio callsign, standard amateur radio packets are transmitted over public amateur radio frequencies and/or the public APRS-IS network as inherent to amateur radio operation.</p>
+
+        <h2>4. Children's Privacy</h2>
+        <p>UV-K10 Pro does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+        <h2>5. Changes &amp; Contact</h2>
+        <p>We may update this Privacy Policy as features evolve. Updates will be posted on this page with a revised effective date. For privacy questions, please visit our <a href="support.html?lang=en">Support Page</a>.</p>
+      </article>
+
+      <!-- SIMPLIFIED CHINESE -->
+      <article data-lang="zh-Hans">
+        <h1>隐私政策</h1>
+        <div class="meta">应用：UV-K10 Pro（UVK10 BLE）&middot; 生效日期：2026年11月30日</div>
+        <p><strong>UV-K10 Pro</strong> 是面向泉盛 UV-K10 Pro 业余无线电手台的原生 iOS 低功耗蓝牙（BLE）伴侣应用。我们高度重视您的隐私：本应用无需注册登录，不含任何广告，也不集成任何第三方统计或广告追踪 SDK。</p>
+
+        <h2>1. 权限访问与使用目的</h2>
+        <ul>
+          <li><strong>精确位置（使用期间）：</strong>仅用于实现应用核心功能——在 APRS 地图上显示当前位置、计算业余无线电卫星过境与多普勒频移、设置 APRS-IS 周边台站过滤范围，以及在您主动同步或发射位置信标时将手机 GPS 坐标发送至 UV-K10 Pro 电台。位置信息绝不用于广告投放或跨应用追踪。</li>
+          <li><strong>蓝牙（BLE）：</strong>仅用于扫描、连接您的 UV-K10 Pro 手台并执行写频、系统与 APRS 设置同步、时间/蓝牙定位同步、只读 Flash 备份及 AX.25/APRS 数据帧收发。后台蓝牙模式（<code>bluetooth-central</code>）仅用于在应用切入后台期间维持长时间只读备份及接收电台推送的 APRS 帧。</li>
+          <li><strong>网络访问：</strong>仅用于连接公开业余无线电 APRS-IS 服务器（浏览周边台站或按您的配置执行 iGate 转发）及更新公开卫星 TLE 轨道数据。</li>
+        </ul>
+
+        <h2>2. 数据存储与保留</h2>
+        <p>所有频道配置、电台设置、APRS 本地缓存、通信日志及只读备份文件均仅保存在您的 iPhone 本地。我们不运营任何收集或存储您个人数据的云端服务器。您可随时在应用内清理日志或卸载应用以移除全部本地数据。</p>
+
+        <h2>3. 第三方共享与业余无线电公开性</h2>
+        <p>我们绝不向任何广告商、数据代理或分析平台出售、出租或共享您的个人信息。若您主动使用个人呼号发射 APRS 信标或开启 APRS-IS 网关，相关业余无线电数据包将按业余无线电公开通信规则在射频频道或公共 APRS-IS 网络中广播。</p>
+
+        <h2>4. 未成年人隐私</h2>
+        <p>本应用不会故意收集 13 周岁以下（或您所在司法辖区规定的最低数字同意年龄以下）未成年人的个人信息。</p>
+
+        <h2>5. 政策更新与联系方式</h2>
+        <p>本隐私政策可能随版本更新而调整，更新后的内容将直接发布于本页面。如有任何隐私相关问题，请访问 <a href="support.html?lang=zh-Hans">技术支持页面</a> 与我们联系。</p>
+      </article>
+
+      <!-- TRADITIONAL CHINESE -->
+      <article data-lang="zh-Hant">
+        <h1>隱私權政策</h1>
+        <div class="meta">應用程式：UV-K10 Pro（UVK10 BLE）&middot; 生效日期：2026年11月30日</div>
+        <p><strong>UV-K10 Pro</strong> 是專為泉盛 UV-K10 Pro 業餘無線電手持機打造的原生 iOS 低功耗藍牙（BLE）伴侶應用程式。我們重視您的隱私：本應用程式無須註冊帳號、不含廣告，亦未整合任何第三方分析或追蹤 SDK。</p>
+
+        <h2>1. 權限存取與使用目的</h2>
+        <ul>
+          <li><strong>精確位置（使用期間）：</strong>僅用於核心功能——於 APRS 地圖顯示目前位置、計算業餘衛星過境與都卜勒頻移、設定 APRS-IS 周邊台站篩選範圍，以及在您主動同步或發射位置信標時將手機 GPS 座標同步至 UV-K10 Pro 電台。絕不用於廣告或跨應用程式追蹤。</li>
+          <li><strong>藍牙（BLE）：</strong>僅用於搜尋並連線至您的 UV-K10 Pro 電台，以進行寫頻、系統與 APRS 設定同步、時間／藍牙定位同步、唯讀 Flash 備份及 AX.25/APRS 封包收發。背景藍牙模式（<code>bluetooth-central</code>）僅用於長時間唯讀備份及接收電台推送的 APRS 封包。</li>
+          <li><strong>網路存取：</strong>僅用於連線公開 APRS-IS 伺服器及下載公開衛星 TLE 軌道資料。</li>
+        </ul>
+
+        <h2>2. 資料儲存與保留</h2>
+        <p>所有頻道、設定、APRS 快取、通訊日誌及唯讀備份檔案皆僅儲存於您的 iPhone 本機。我們不營運任何收集個人資料的雲端伺服器。您可隨時清除資料或解除安裝應用程式。</p>
+
+        <h2>3. 第三方共享</h2>
+        <p>我們絕不出售或向第三方廣告／分析平台共享您的個人資料。當您主動發射 APRS 信標或啟用 APRS-IS 閘道時，業餘無線電封包會依業餘無線電規範於公開頻率或 APRS-IS 網路中傳送。</p>
+
+        <h2>4. 兒童隱私</h2>
+        <p>本應用程式不會刻意收集未滿 13 歲（或當地法定年齡）兒童的個人資料。</p>
+
+        <h2>5. 政策更新與聯絡方式</h2>
+        <p>若本政策有所變更，將直接更新於本頁。如有任何疑問，請造訪 <a href="support.html?lang=zh-Hant">技術支援頁面</a>。</p>
+      </article>
+
+      <!-- JAPANESE -->
+      <article data-lang="ja">
+        <h1>プライバシーポリシー</h1>
+        <div class="meta">アプリ：UV-K10 Pro（UVK10 BLE）&middot; 発効日：2026年11月30日</div>
+        <p><strong>UV-K10 Pro</strong> は、Quansheng UV-K10 Pro アマチュア無線機向けのネイティブ iOS Bluetooth Low Energy（BLE）コンパニオンアプリです。アカウント登録、広告、サードパーティ製のトラッキング SDK は一切使用していません。</p>
+
+        <h2>1. アクセスする情報と利用目的</h2>
+        <ul>
+          <li><strong>正確な位置情報（使用中のみ）：</strong>APRS 地図での現在地表示、アマチュア衛星のパスおよびドップラーシフト計算、APRS-IS 周辺局フィルタ設定、およびユーザー操作による無線機への Bluetooth GPS 同期・位置ビーコン送信のためにのみ使用します。広告やトラッキングには一切使用しません。</li>
+          <li><strong>Bluetooth（BLE）：</strong>UV-K10 Pro 無線機の検出・接続、チャンネル書込、設定同期、時刻・位置同期、読み取り専用フラッシュバックアップ、AX.25/APRS パケット送受信にのみ使用します。バックグラウンド BLE（<code>bluetooth-central</code>）は、バックアップ通信の継続および無線機からの APRS 受信フレームの受け取りにのみ使用されます。</li>
+          <li><strong>ネットワーク通信：</strong>公開 APRS-IS サーバーへの接続および公開衛星 TLE 軌道データの取得にのみ使用します。</li>
+        </ul>
+
+        <h2>2. データの保存</h2>
+        <p>チャンネルデータ、設定、APRS キャッシュ、通信ログ、バックアップファイルはすべてお使いの iPhone 内にのみ保存されます。開発者が個人データを収集・保存するサーバーは運用していません。</p>
+
+        <h2>3. 第三者提供</h2>
+        <p>個人情報を第三者に販売・共有することはありません。ユーザーが自らコールサインを設定し APRS ビーコン送信や APRS-IS ゲートウェイを有効にした場合、アマチュア無線の仕様に基づき公開周波数または APRS-IS ネットワークへパケットが送信されます。</p>
+
+        <h2>4. 子どものプライバシー</h2>
+        <p>本アプリは 13 歳未満（または各地域の法定年齢未満）の子どもから意図的に個人情報を収集することはありません。</p>
+
+        <h2>5. 改定およびお問い合わせ</h2>
+        <p>本ポリシーを変更した場合は本ページに掲載します。お問い合わせは <a href="support.html?lang=ja">サポートページ</a> をご覧ください。</p>
+      </article>
+
+      <!-- FRENCH -->
+      <article data-lang="fr">
+        <h1>Politique de confidentialité</h1>
+        <div class="meta">Application : UV-K10 Pro (UVK10 BLE) &middot; Date d'effet : 30 novembre 2026</div>
+        <p><strong>UV-K10 Pro</strong> est une application compagnon iOS native en Bluetooth Low Energy (BLE) conçue pour l'émetteur-récepteur radioamateur Quansheng UV-K10 Pro. L'application ne nécessite aucun compte, ne contient aucune publicité et n'intègre aucun SDK tiers de suivi ou d'analyse.</p>
+
+        <h2>1. Données consultées et finalités</h2>
+        <ul>
+          <li><strong>Localisation précise (lorsque l'app est active) :</strong> Utilisée uniquement pour les fonctionnalités de l'application : centrage de la carte APRS, calcul des passages de satellites radioamateurs et du décalage Doppler, filtrage régional APRS-IS et synchronisation des coordonnées GPS vers votre radio UV-K10 Pro via BLE. Elle n'est jamais utilisée à des fins publicitaires ni de suivi.</li>
+          <li><strong>Bluetooth (BLE) :</strong> Utilisé exclusivement pour communiquer avec votre radio UV-K10 Pro (programmation des canaux, synchronisation des réglages, heure/position, sauvegarde mémoire en lecture seule et trames AX.25/APRS). Le mode arrière-plan (<code>bluetooth-central</code>) sert uniquement à maintenir la liaison durant les sauvegardes longues et la réception de trames APRS.</li>
+          <li><strong>Accès réseau :</strong> Utilisé uniquement pour la connexion aux serveurs publics APRS-IS et le téléchargement des données orbitales TLE publiques.</li>
+        </ul>
+
+        <h2>2. Stockage des données</h2>
+        <p>Tous les canaux, réglages, caches APRS, journaux de communication et sauvegardes sont stockés localement sur votre iPhone. Aucun serveur central ne collecte vos données personnelles. Vous pouvez supprimer ces données ou désinstaller l'application à tout moment.</p>
+
+        <h2>3. Partage avec des tiers</h2>
+        <p>Nous ne vendons ni ne partageons vos données personnelles. Lorsque vous choisissez d'émettre une balise APRS ou d'activer la passerelle APRS-IS avec votre indicatif radioamateur, les paquets sont transmis sur les fréquences radioamateurs publiques et/ou le réseau public APRS-IS.</p>
+
+        <h2>4. Confidentialité des enfants</h2>
+        <p>L'application ne collecte pas sciemment de données personnelles concernant les enfants de moins de 13 ans (ou l'âge légal applicable dans votre pays).</p>
+
+        <h2>5. Modifications et contact</h2>
+        <p>Toute mise à jour de cette politique sera publiée sur cette page. Pour toute question, consultez notre <a href="support.html?lang=fr">page d'assistance</a>.</p>
+      </article>
+
+      <!-- SPANISH -->
+      <article data-lang="es">
+        <h1>Política de privacidad</h1>
+        <div class="meta">Aplicación: UV-K10 Pro (UVK10 BLE) &middot; Fecha de vigencia: 30 de noviembre de 2026</div>
+        <p><strong>UV-K10 Pro</strong> es una aplicación nativa de iOS con Bluetooth Low Energy (BLE) para el transceptor de radioaficionado Quansheng UV-K10 Pro. No requiere cuentas de usuario, no muestra anuncios y no integra SDK de seguimiento ni análisis de terceros.</p>
+
+        <h2>1. Información utilizada y finalidad</h2>
+        <ul>
+          <li><strong>Ubicación precisa (mientras se usa la app):</strong> Se utiliza exclusivamente para funciones de la app: centrar el mapa APRS, calcular pasos de satélites de radioaficionados y efecto Doppler, filtrar estaciones APRS-IS cercanas y sincronizar las coordenadas GPS del iPhone con la radio UV-K10 Pro por BLE. Nunca se utiliza para publicidad ni seguimiento.</li>
+          <li><strong>Bluetooth (BLE):</strong> Se utiliza únicamente para conectar y comunicarse con su radio UV-K10 Pro para programar canales, sincronizar ajustes, hora/ubicación, realizar copias de seguridad de solo lectura e intercambiar tramas AX.25/APRS. El modo en segundo plano (<code>bluetooth-central</code>) mantiene activa la conexión durante copias de seguridad largas y la recepción de paquetes APRS.</li>
+          <li><strong>Acceso a red:</strong> Se usa solo para conectarse a servidores públicos APRS-IS y descargar datos orbitales TLE públicos de satélites.</li>
+        </ul>
+
+        <h2>2. Almacenamiento de datos</h2>
+        <p>Todos los canales, ajustes, caché de estaciones APRS, registros de comunicación y copias de seguridad se guardan localmente en su iPhone. No operamos ningún servidor que recopile sus datos personales.</p>
+
+        <h2>3. Compartición con terceros</h2>
+        <p>No vendemos ni compartimos su información personal con terceros. Si decide transmitir balizas APRS o habilitar iGate en APRS-IS con su indicativo, dichos paquetes se difunden en frecuencias públicas de radioaficionado y/o la red pública APRS-IS.</p>
+
+        <h2>4. Privacidad infantil</h2>
+        <p>Esta aplicación no recopila conscientemente datos personales de menores de 13 años (o la edad legal aplicable en su jurisdicción).</p>
+
+        <h2>5. Cambios y contacto</h2>
+        <p>Cualquier actualización de esta política se publicará en esta página. Para consultas de privacidad, visite nuestra <a href="support.html?lang=es">página de soporte</a>.</p>
+      </article>
+
+      <div class="footer">
+        <span>&copy; 2026 UV-K10 Pro (UVK10 BLE)</span>
+        <a id="cross-link" href="support.html">Support / 技术支持</a>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const supported = ["en", "zh-Hans", "zh-Hant", "ja", "fr", "es"];
+      const titles = {
+        "en": "UV-K10 Pro — Privacy Policy",
+        "zh-Hans": "UV-K10 Pro — 隐私政策",
+        "zh-Hant": "UV-K10 Pro — 隱私權政策",
+        "ja": "UV-K10 Pro — プライバシーポリシー",
+        "fr": "UV-K10 Pro — Politique de confidentialité",
+        "es": "UV-K10 Pro — Política de privacidad"
+      };
+      function detectLang() {
+        const params = new URLSearchParams(window.location.search);
+        const q = params.get("lang");
+        if (q && supported.includes(q)) return q;
+        const nav = (navigator.language || "en").toLowerCase();
+        if (nav.startsWith("zh-tw") || nav.startsWith("zh-hk") || nav.startsWith("zh-hant")) return "zh-Hant";
+        if (nav.startsWith("zh")) return "zh-Hans";
+        if (nav.startsWith("ja")) return "ja";
+        if (nav.startsWith("fr")) return "fr";
+        if (nav.startsWith("es")) return "es";
+        return "en";
+      }
+      function setLang(lang) {
+        if (!supported.includes(lang)) lang = "en";
+        document.documentElement.lang = lang;
+        document.title = titles[lang];
+        document.querySelectorAll("[data-lang]").forEach(el => {
+          el.classList.toggle("active", el.getAttribute("data-lang") === lang);
+        });
+        document.querySelectorAll(".lang-btn").forEach(btn => {
+          btn.classList.toggle("active", btn.getAttribute("data-target") === lang);
+        });
+        const cross = document.getElementById("cross-link");
+        if (cross) cross.href = "support.html?lang=" + encodeURIComponent(lang);
+      }
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const lang = btn.getAttribute("data-target");
+          setLang(lang);
+          history.replaceState(null, "", "?lang=" + encodeURIComponent(lang));
+        });
+      });
+      setLang(detectLang());
+    })();
+  </script>
+</body>
+</html>

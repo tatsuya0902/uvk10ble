@@ -709,7 +709,7 @@ struct MapAprsTabView: View {
             Divider()
             VStack(spacing: 8) {
                 HStack {
-                    TextField("目标呼号 (如 BG9KJD-7)", text: $msgRecipient)
+                    TextField("目标呼号 (如 NOCALL-7)", text: $msgRecipient)
                         .textInputAutocapitalization(.characters)
                         .autocorrectionDisabled()
                         .textFieldStyle(.roundedBorder)

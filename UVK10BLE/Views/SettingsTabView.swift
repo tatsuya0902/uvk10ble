@@ -270,7 +270,7 @@ struct SettingsTabView: View {
                     HStack {
                         Text("Local Callsign (9-13)")
                         Spacer()
-                        TextField("BG9KJD", text: $store.aprsConfig.callsign)
+                        TextField("NOCALL", text: $store.aprsConfig.callsign)
                             .textInputAutocapitalization(.characters)
                             .autocorrectionDisabled()
                             .multilineTextAlignment(.trailing)

@@ -185,7 +185,7 @@
 "电池电压" = "Tension batterie";
 "留空为无" = "Vide = Aucun";
 "监听" = "Moniteur";
-"目标呼号 (如 BG9KJD-7)" = "Indicatif cible (ex: F1ABC-7)";
+"目标呼号 (如 NOCALL-7)" = "Indicatif cible (ex: F1ABC-7)";
 "直发" = "Direct";
 "离线保存" = "Enreg. hors-ligne";
 "离线编辑模式：所有修改自动保存在本地，连接蓝牙后可一键写入电台。" = "Mode hors-ligne : les modifications sont enregistrées localement et prêtes à être écrites.";
