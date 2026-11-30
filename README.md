@@ -1,127 +1,93 @@
-# UV-K10 Pro (UVK10 BLE) — 应用说明文档
+# UV-K10 Pro (`UVK10 BLE`)
 
-**UV-K10 Pro**（工程名 `UVK10 BLE`）是一款面向 **泉盛 Quansheng UV-K10 Pro** 对讲机的原生 iOS 低功耗蓝牙（BLE）伴侣应用，采用 SwiftUI + UIKit 原生开发，优先完整适配 **UV-K10 Pro 原厂固件 `v8.02.16`**。
-
----
-
-## 1. 运行环境与兼容性
-
-- **支持设备**：iPhone（iOS 16.0 及以上，竖屏）
-- **目标电台**：Quansheng UV-K10 Pro（原厂固件 `v8.02.16`）
-- **连接方式**：低功耗蓝牙（BLE，支持后台蓝牙连接 `bluetooth-central`）
-- **界面语言**：内置 6 种语言（默认 **English**，可在应用内随时切换：English、简体中文、繁體中文、日本語、Français、Español）
-- **所需权限**：
-  - **蓝牙权限**：用于扫描并连接 UV-K10 Pro 电台，执行写频、设置同步、蓝牙定位同步与 APRS 收发。
-  - **位置权限（使用期间）**：用于 APRS 地图定位、向电台同步手机坐标以及计算业余无线电卫星过境与多普勒频移。
+Native iOS 16+ SwiftUI & UIKit Bluetooth Low Energy (BLE) companion app for the **Quansheng UV-K10 Pro** handheld amateur radio transceiver (stock firmware `v8.02.16`).
 
 ---
 
-## 2. 核心功能模块（5 大标签页）
+## Features
 
-### 2.1 地图 / APRS（Map）
-- **原生 Apple Maps（`MKMapView`）**：支持标准 APRS 图标表渲染（Primary / Alternate 符号表），电台位置与图标实时刷新，不强制自动回中，便于手动拖拽浏览。
-- **APRS-IS 与本地缓存**：支持接收并缓存 APRS-IS 周边台站数据（支持 `15m–24h` 时间窗口过滤），并与电台蓝牙 APRS 帧整合显示。
-- **中国区域地图纠偏**：仅在 Apple Maps 显示层对中国境内坐标执行 WGS-84 ↔ GCJ-02 转换；内部 APRS 封包、蓝牙定位同步与卫星计算始终保持纯 WGS-84 坐标。
-- **APRS 监听与消息**：支持查看 APRS Monitor 原始包、短消息收发与 TNC/APRS-IS 状态管理。
+### 1. Map & APRS
+- Native Apple Maps (`MKMapView`) rendering with standard APRS Primary & Alternate symbol tables and live station updates (without forced auto-recentering).
+- Built-in APRS-IS client with local station caching and configurable age filtering (`15m`–`24h`).
+- Automatic WGS-84 ↔ GCJ-02 display correction for mainland China on Apple Maps while keeping all internal APRS packets, BLE GPS sync, and satellite calculations in pure WGS-84.
+- Live AX.25 packet monitor, position beaconing, and APRS messaging over BLE.
 
-### 2.2 卫星（Satellite）
-- **过境预测与轨道预览**：内置 SGP4 轨道引擎，支持未来 18 小时业余无线电卫星过境列表及选中过境的完整地面轨迹预览（准确回溯至 `0°` 仰角 AOS/LOS）。
-- **多普勒写频**：支持为所有内置卫星（含 ISS SSTV）一键生成 5 步多普勒频道（写入 `CH-991`～`CH-995`），自动同步更新频道频段属性表并在写入完成后自动重启电台生效。
+### 2. Amateur Satellites & Doppler
+- Onboard SGP4 pass predictor with 18-hour upcoming pass lists and full horizon-to-horizon (`0°` AOS/LOS) ground track previews.
+- One-tap 5-step Doppler memory channel generation (`CH-991`–`CH-995`) for all supported satellites, including ISS SSTV, with automatic band-attribute updates and radio reboot.
 
-### 2.3 电台主页（Radio）
-- **实时连接与双频状态**：展示 BLE 连接状态、当前协议模式、主副 VFO（A/B）及双守候状态。
-- **一键同步时间与蓝牙定位（Sync Time & Location）**：
-  - 仅发送原厂实时同步指令（`0x02BC`），将手机当前时间（RTC）与实时 GPS 坐标写入电台内存中的蓝牙定位（BT GPS）。
-  - **即时生效、无需重启**，且**不会改写**电台 Flash 中的固定坐标（Fixed Pos）；同步成功后电台屏幕左下角显示蓝牙定位图标。
+### 3. Radio Dashboard
+- Displays BLE connection state, active protocol profile, live VFO A/B frequency/channel mode, and Dual Watch status.
+- **Sync Time & Location (`0x02BC`)**: Syncs iPhone RTC time and live Bluetooth GPS coordinates directly to radio RAM—instant without rebooting and without overwriting Flash Fixed Position.
 
-### 2.4 频道管理（Channels）
-- **批量读写与单信道编辑**：支持读取与编辑外置 Flash 频道表（最多 1024 条，默认快速扫描前 128 信道，可展开全部），包含接收频率、差频、差频方向（无 / + / -）、发射功率（Low / High / Ultra High）、带宽（25 kHz / 12.5 kHz）、调制方式（FM / AM / SSB / CW）、步进、收发 CTCSS 亚音及 16 字节信道名。
-- **频段属性表同步与自动重启**：写入频道时自动同步更新 `0x011000` 频段属性表（`0..6` 对应 F1～F7，空信道写 `0xFF`），并在写入完成后发送重启指令使电台立即加载新频道。
-- **离线备份与导入**：支持将频道表导出为备份文件，或离线编辑后导入/直传电台。
+### 4. Wireless Channel Programming
+- Read, edit, and write up to **1,024 memory channels** (`0x000000`, 64 bytes/channel), including RX frequency, TX offset & direction, TX power (`Low (L)` / `High (H)` / `Ultra High (T)`), bandwidth (`25 kHz` / `12.5 kHz`), modulation (`FM` / `AM` / `SSB` / `CW`), step, CTCSS tones, and 16-byte channel names.
+- Local-first editing: tapping **Save** saves edits locally; tapping **Write to Radio** writes channels together with the `0x011000` band-attribute table and automatically reboots the radio (`0x05DD`).
+- Offline `.bin` and `.csv` backup, export, and import.
 
-### 2.5 电台设置与安全备份（Settings）
-- **蓝牙连接管理**：置顶入口管理 BLE 扫描、连接与握手同步。
-- **原厂完整系统设置（`0x013000`）**：严格按官方 UV-K10 Pro 说明书与厂家 `K8.json` 内存映射分组，覆盖：
-  - **General Settings（Menu 1）**：省电比、背光、按键音、信道显示模式、自动锁键、MIC 增益、开机显示、菜单超时、侧键 1/2/3 短按与长按（官方 12 项功能枚举）、LCD RGB 背光亮度、收发背光指示、时区（`UTC-11`～`UTC+12`）、电台语言。
-  - **Service & Work Settings（Menu 2/3/4）**：静噪、VOX 及灵敏度、双守候、主频段、发射限时 TOT、尾音消除 STE、过中继尾音 RP-STE、通话许可音、尾音提示 Roger、报警模式、信号条 SBAR、CW 音调频率、收音机工作模式、信令侧音、解码响应、扫描恢复方式。
-  - **Accessories & Host Info（Menu 10/11）**：GNSS 开关、蓝牙开关、主机 BLE 名称、开机字符 `LOGO1`。
-- **原厂完整 APRS 设置（`0x01E000`，Menu 9）**：最小发送间隔、自动信标周期、格式（Normal / Mic-E）、定位源（机内 GNSS / 固定坐标 / 手机蓝牙定位）、APRS 侧音、短信 ACK ID、自动回复与延时、固定信道带宽与功率、预载波时间、本机/目标呼号与 SSID、信号路径、固定坐标（支持一键填入当前手机坐标）、位置注释及 8 项接收过滤器。
-- **只读校准与整片备份**：
-  - 支持只读备份 **4 KB 出厂校准扇区**（`0x020000`，带 SHA-256 校验摘要）。
-  - 支持只读备份 **2 MB 整片外置 Flash**（`0x000000`～`0x1FEFFF`），支持传输中途取消与 `.bin` 文件导出。
-- **英文通信日志**：记录 BLE 协议交互与地址细节，支持一键复制、导出 `.txt` 与清空。
+### 5. Radio Settings & Read-Only Hardware Backup
+- Complete stock `v8.02.16` **System Settings** (`0x013000`, `0x128` B) and **APRS Settings** (`0x01E000`, `256` B) aligned with the official UV-K10 Pro user manual and factory memory map (`General Settings`, `Service & Work Settings`, `Accessories & Host Info`, `APRS Settings (Menu 9)`).
+- **Read-Only Calibration & Full Flash Backup**: Safely back up the 4 KB factory calibration sector (`0x020000`, with SHA-256 verification) and the full 2 MB external flash (`0x000000`–`0x1FEFFF`).
+- Built-in English communication log viewer with copy, `.txt` export, and clear controls.
+- In-app runtime language switcher supporting **6 languages**: English (default), 简体中文, 繁體中文, 日本語, Français, and Español.
 
 ---
 
-## 3. 快速上手指南
+## Hardware Safety & Protected Memory Regions
 
-1. **开启电台蓝牙**：在 UV-K10 Pro 菜单 `10-3 BT` 中打开蓝牙。
-2. **连接电台**：打开 App → 进入 **Settings** 或点击主页蓝牙状态 → 扫描并连接 `UV-K10Pro-xxx`，完成握手。
-3. **首次备份（强烈建议）**：进入 **Settings → 校准与整片备份（只读）**，分别备份 4 KB 校准区与 2 MB 整片 Flash 并妥善保存。
-4. **同步时间与定位**：在 **Radio** 页点击 **Sync Time & Location**，确认电台屏幕左下角出现蓝牙定位图标。
-5. **读写频道与设置**：
-   - 在 **Channels** 页点击读取，修改后点击写入（写入后电台将自动重启生效）。
-   - 在 **Settings** 页点击读取设置，调整参数后点击写入电台。
-
----
-
-## 4. 内存映射与安全保护说明
-
-为避免损坏电台射频校准数据或锁死设备，应用内置以下硬件安全保护：
-
-| Flash 地址范围 | 用途 | 访问策略 |
+| Flash Address | Region | Access Policy |
 |---|---|---|
-| `0x000000`～`0x00FFFF` | 频道记录区（1024 × 64 B） | 可读写（同步更新 `0x011000`） |
-| `0x011000`～`0x0113FF` | 频道频段属性表（1024 × 1 B） | 可读写 |
-| `0x013000`～`0x013127` | 系统设置块（`0x128` B） | 可读写（保留未映射原始字节） |
-| `0x015000`～`0x01500F` | A/B 屏当前槽位状态 | 只读 |
-| `0x01E000`～`0x01E0FF` | APRS 设置块（256 B） | 可读写（保留未映射原始字节） |
-| `0x020000`～`0x020FFF` | 出厂校准扇区（4 KB） | **严格只读，禁止写入** |
-| `0x022000`～`0x025FFF` | APRS 接收日志（64 × 256 B） | 只读 |
-| `0x0A0000` 起 | Si4732 补丁区 | **严格禁止写入** |
-| `0x1FF000` 起 | 设备信息与序列号区 | **严格禁止写入** |
+| `0x000000`–`0x00FFFF` | Memory Channels (1,024 × 64 B) | Read / Write (syncs `0x011000`) |
+| `0x011000`–`0x0113FF` | Channel Band Attribute Table (1,024 × 1 B) | Read / Write |
+| `0x013000`–`0x013127` | System Settings (`0x128` B) | Read / Write (preserves unmapped bytes) |
+| `0x015000`–`0x01500F` | Active VFO A/B Screen Slots | Read-Only |
+| `0x01E000`–`0x01E0FF` | APRS Configuration (`256` B) | Read / Write (preserves unmapped bytes) |
+| `0x020000`–`0x020FFF` | Factory Calibration Sector (4 KB) | **Strictly Read-Only (write blocked)** |
+| `0x022000`–`0x025FFF` | APRS RX Log (64 × 256 B) | Read-Only |
+| `0x0A0000+` | Si4732 SSB Patch | **Write Blocked** |
+| `0x1FF000+` | Device Info & Serial | **Write Blocked** |
 
-- **工厂测试指令屏蔽**：完全移除工厂测试指令（`0x02D7` / `0x02DF`），避免电台误入工厂测试模式锁死。
-- **OTA 服务隔离**：不访问 PhyPlus OTA 特征通道，防止误刷固件。
+- Factory-test commands (`0x02D7` / `0x02DF`) are completely excluded to prevent locking the radio in test mode.
+- The PhyPlus BLE OTA service (`5833FF01-...`) is strictly ignored; all communication uses the transparent UART service `0xFF12` (`FFF2` write / `FFF3` notify).
 
 ---
 
-## 5. 工程目录结构
+## Requirements & Building from Source
+
+- **Xcode 15+** / **iOS 16.0+** (iPhone, Portrait)
+- **Quansheng UV-K10 Pro** with stock firmware `v8.02.16` and Bluetooth enabled (Menu `10-3 BT`)
+
+1. Open `UVK10BLE.xcodeproj` in Xcode.
+2. Under **Signing & Capabilities**, select your Apple Developer Team and configure a unique Bundle Identifier.
+3. Connect an iPhone and run (**⌘R**), or select **Any iOS Device (arm64)** and run **Product → Archive**.
+
+---
+
+## Project Structure
 
 ```text
 UVK10BLE/
-├── UVK10BLE.xcodeproj        # Xcode 工程配置
+├── UVK10BLE.xcodeproj        # Xcode project
+├── README.md                 # Project overview
+├── RELEASE.md                # App Store release & submission guide
+├── LICENSE                   # MIT License
+├── docs/                     # 6-language GitHub Pages (Support & Privacy Policy)
+│   ├── index.html
+│   ├── support.html
+│   └── privacy.html
 └── UVK10BLE/
-    ├── UVK10BLEApp.swift     # 应用入口与 5 标签页导航
-    ├── Info.plist            # 权限声明与后台 BLE 模式
-    ├── Models/
-    │   ├── K10Protocol.swift # BLE 协议封包、握手与命令定义
-    │   ├── K10Memory.swift   # 原厂 Flash 频道/系统设置/APRS 编解码
-    │   └── AX25Aprs.swift    # AX.25 / APRS 帧编解码与坐标处理
-    ├── Services/
-    │   ├── K10BleManager.swift      # CoreBluetooth 扫描、连接与分包收发
-    │   ├── RadioStore.swift         # 全局状态管理与读写编排
-    │   ├── RadioStoreBackup.swift   # 设置/频道/Flash 备份与导入导出
-    │   ├── K10BackupDocument.swift  # iOS FileDocument 封装
-    │   ├── AprsIsClient.swift       # APRS-IS TCP 客户端与本地缓存
-    │   ├── AprsFyiClient.swift      # 辅助 APRS 查询服务
-    │   ├── SatelliteEngine.swift    # SGP4 过境预测与轨迹计算
-    │   ├── SatelliteDoppler.swift   # 5 步多普勒频道生成与写入
-    │   └── LocalizationManager.swift # 6 语言运行时切换管理
-    ├── Views/
-    │   ├── MapAprsTabView.swift     # 地图与 APRS 视图
-    │   ├── SatelliteTabView.swift   # 卫星过境与轨迹视图
-    │   ├── RadioHomeTabView.swift   # 电台主页与时间/位置同步
-    │   ├── ChannelsTabView.swift    # 频道读写与编辑视图
-    │   ├── SettingsTabView.swift    # 系统/APRS 设置与备份视图
-    │   └── BleConnectSheet.swift    # BLE 连接弹窗
-    └── *.lproj/              # en, zh-Hans, zh-Hant, ja, fr, es 本地化资源
+    ├── UVK10BLEApp.swift     # App entry point & 5-tab navigation
+    ├── Info.plist            # BLE & Location permissions, bluetooth-central mode
+    ├── Models/               # BLE protocol framing, Flash memory map, AX.25/APRS codec
+    ├── Services/             # CoreBluetooth manager, RadioStore, APRS-IS, SGP4, Backup, L10n
+    ├── Views/                # SwiftUI tabs & native MKMapView wrapper
+    └── *.lproj/              # en, zh-Hans, zh-Hant, ja, fr, es localizations
 ```
 
 ---
 
-## 6. 常见问题排查
+## Documentation & License
 
-- **修改频道后电台未立即更新**：写入完成后电台会自动执行重启（约 1～2 秒），请等待电台重新进入主界面后再切换信道；如未重启，可手动开关机验证。
-- **找不到蓝牙设备**：请确认电台菜单 `10-3 BT` 已开启，且未被其他手机或电脑占用 BLE 连接。
-- **定位同步后无图标**：请确认已授予 App「使用期间定位」权限，且手机已获取到有效 GPS 定位后再点击 **Sync Time & Location**。
+- **App Store Release Guide**: [RELEASE.md](RELEASE.md)
+- **Support & Privacy Policy (6 Languages)**: [docs/support.html](docs/support.html) · [docs/privacy.html](docs/privacy.html)
+- **License**: Released under the [MIT License](LICENSE).
