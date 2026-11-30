@@ -1,0 +1,3 @@
+/* ja InfoPlist.strings */
+"NSBluetoothAlwaysUsageDescription" = "Bluetooth Low Energy (BLE) で UV-K10 Pro 無線機に接続し、状態監視、チャンネル書き込み、設定同期、APRS 送受信を行うために使用します。";
+"NSLocationWhenInUseUsageDescription" = "APRS 地図での現在地表示、無線機への GPS 同期、アマチュア無線衛星のパス計算およびドップラー補正に使用します。";

@@ -1,0 +1,399 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* UVK10BLEApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000001 /* UVK10BLEApp.swift */; };
+		A10000010000000000000002 /* K10Protocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000002 /* K10Protocol.swift */; };
+		A10000010000000000000003 /* K10Memory.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000003 /* K10Memory.swift */; };
+		A10000010000000000000004 /* AX25Aprs.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000004 /* AX25Aprs.swift */; };
+		A10000010000000000000005 /* K10BleManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000005 /* K10BleManager.swift */; };
+		A10000010000000000000006 /* AprsFyiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000006 /* AprsFyiClient.swift */; };
+		A10000010000000000000007 /* SatelliteEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000007 /* SatelliteEngine.swift */; };
+		A10000010000000000000008 /* RadioStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000008 /* RadioStore.swift */; };
+		A10000010000000000000009 /* BleConnectSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000009 /* BleConnectSheet.swift */; };
+		A1000001000000000000000A /* MapAprsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000001000000000000000A /* MapAprsTabView.swift */; };
+		A1000001000000000000000B /* SatelliteTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000001000000000000000B /* SatelliteTabView.swift */; };
+		A1000001000000000000000C /* RadioHomeTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000001000000000000000C /* RadioHomeTabView.swift */; };
+		A1000001000000000000000D /* ChannelsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000001000000000000000D /* ChannelsTabView.swift */; };
+		A1000001000000000000000E /* SettingsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000001000000000000000E /* SettingsTabView.swift */; };
+		A1000001000000000000000F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1000001000000000000000F /* Assets.xcassets */; };
+		A10000010000000000000011 /* AprsIsClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000011 /* AprsIsClient.swift */; };
+		A10000010000000000000012 /* SatelliteDoppler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000012 /* SatelliteDoppler.swift */; };
+		A10000010000000000000013 /* K10BackupDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000013 /* K10BackupDocument.swift */; };
+		A10000010000000000000014 /* RadioStoreBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000014 /* RadioStoreBackup.swift */; };
+		A10000010000000000000015 /* LocalizationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000015 /* LocalizationManager.swift */; };
+		A10000010000000000000016 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = D20000010000000000000001 /* Localizable.strings */; };
+		A10000010000000000000017 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = D20000010000000000000002 /* InfoPlist.strings */; };
+		A10000020000000000000091 /* aprs-symbols-primary.png in Resources */ = {isa = PBXBuildFile; fileRef = A10000010000000000000091 /* aprs-symbols-primary.png */; };
+		A10000020000000000000092 /* aprs-symbols-alternate.png in Resources */ = {isa = PBXBuildFile; fileRef = A10000010000000000000092 /* aprs-symbols-alternate.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000010000000000000091 /* aprs-symbols-primary.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "aprs-symbols-primary.png"; sourceTree = "<group>"; };
+		A10000010000000000000092 /* aprs-symbols-alternate.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "aprs-symbols-alternate.png"; sourceTree = "<group>"; };
+		B10000010000000000000000 /* UVK10 BLE.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "UVK10 BLE.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000010000000000000001 /* UVK10BLEApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UVK10BLEApp.swift; sourceTree = "<group>"; };
+		B10000010000000000000002 /* K10Protocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = K10Protocol.swift; sourceTree = "<group>"; };
+		B10000010000000000000003 /* K10Memory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = K10Memory.swift; sourceTree = "<group>"; };
+		B10000010000000000000004 /* AX25Aprs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AX25Aprs.swift; sourceTree = "<group>"; };
+		B10000010000000000000005 /* K10BleManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = K10BleManager.swift; sourceTree = "<group>"; };
+		B10000010000000000000006 /* AprsFyiClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AprsFyiClient.swift; sourceTree = "<group>"; };
+		B10000010000000000000007 /* SatelliteEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SatelliteEngine.swift; sourceTree = "<group>"; };
+		B10000010000000000000008 /* RadioStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioStore.swift; sourceTree = "<group>"; };
+		B10000010000000000000009 /* BleConnectSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BleConnectSheet.swift; sourceTree = "<group>"; };
+		B1000001000000000000000A /* MapAprsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapAprsTabView.swift; sourceTree = "<group>"; };
+		B1000001000000000000000B /* SatelliteTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SatelliteTabView.swift; sourceTree = "<group>"; };
+		B1000001000000000000000C /* RadioHomeTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioHomeTabView.swift; sourceTree = "<group>"; };
+		B1000001000000000000000D /* ChannelsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelsTabView.swift; sourceTree = "<group>"; };
+		B1000001000000000000000E /* SettingsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsTabView.swift; sourceTree = "<group>"; };
+		B1000001000000000000000F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10000010000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000010000000000000011 /* AprsIsClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AprsIsClient.swift; sourceTree = "<group>"; };
+		B10000010000000000000012 /* SatelliteDoppler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SatelliteDoppler.swift; sourceTree = "<group>"; };
+		B10000010000000000000013 /* K10BackupDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = K10BackupDocument.swift; sourceTree = "<group>"; };
+		B10000010000000000000014 /* RadioStoreBackup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioStoreBackup.swift; sourceTree = "<group>"; };
+		B10000010000000000000015 /* LocalizationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizationManager.swift; sourceTree = "<group>"; };
+		B20000010000000000000001 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		B20000010000000000000002 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		B20000010000000000000003 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B20000010000000000000004 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B20000010000000000000005 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B20000010000000000000006 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B20000010000000000000011 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		B20000010000000000000012 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		B20000010000000000000013 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B20000010000000000000014 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B20000010000000000000015 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B20000010000000000000016 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C10000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D10000010000000000000002 /* UVK10BLE */,
+				D10000010000000000000006 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000010000000000000002 /* UVK10BLE */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000001 /* UVK10BLEApp.swift */,
+				D10000010000000000000003 /* Models */,
+				D10000010000000000000004 /* Services */,
+				D10000010000000000000005 /* Views */,
+				B1000001000000000000000F /* Assets.xcassets */,
+				A10000010000000000000092 /* aprs-symbols-alternate.png */,
+				A10000010000000000000091 /* aprs-symbols-primary.png */,
+				D20000010000000000000001 /* Localizable.strings */,
+				D20000010000000000000002 /* InfoPlist.strings */,
+				B10000010000000000000010 /* Info.plist */,
+			);
+			path = UVK10BLE;
+			sourceTree = "<group>";
+		};
+		D10000010000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000002 /* K10Protocol.swift */,
+				B10000010000000000000003 /* K10Memory.swift */,
+				B10000010000000000000004 /* AX25Aprs.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D10000010000000000000004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000005 /* K10BleManager.swift */,
+				B10000010000000000000006 /* AprsFyiClient.swift */,
+				B10000010000000000000011 /* AprsIsClient.swift */,
+				B10000010000000000000007 /* SatelliteEngine.swift */,
+				B10000010000000000000008 /* RadioStore.swift */,
+				B10000010000000000000012 /* SatelliteDoppler.swift */,
+				B10000010000000000000013 /* K10BackupDocument.swift */,
+				B10000010000000000000014 /* RadioStoreBackup.swift */,
+				B10000010000000000000015 /* LocalizationManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D10000010000000000000005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000009 /* BleConnectSheet.swift */,
+				B1000001000000000000000A /* MapAprsTabView.swift */,
+				B1000001000000000000000B /* SatelliteTabView.swift */,
+				B1000001000000000000000C /* RadioHomeTabView.swift */,
+				B1000001000000000000000D /* ChannelsTabView.swift */,
+				B1000001000000000000000E /* SettingsTabView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D10000010000000000000006 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000000 /* UVK10 BLE.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E10000010000000000000001 /* UVK10BLE */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10000010000000000000002 /* Build configuration list for PBXNativeTarget "UVK10BLE" */;
+			buildPhases = (
+				E20000010000000000000001 /* Sources */,
+				C10000010000000000000001 /* Frameworks */,
+				E30000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = UVK10BLE;
+			productName = "UVK10 BLE";
+			productReference = B10000010000000000000000 /* UVK10 BLE.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = F10000010000000000000001 /* Build configuration list for PBXProject "UVK10BLE" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				fr,
+				es,
+				ja,
+				"zh-Hans",
+				"zh-Hant",
+				Base,
+			);
+			mainGroup = D10000010000000000000001;
+			productRefGroup = D10000010000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000010000000000000001 /* UVK10BLE */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E30000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000001000000000000000F /* Assets.xcassets in Resources */,
+				A10000020000000000000092 /* aprs-symbols-alternate.png in Resources */,
+				A10000020000000000000091 /* aprs-symbols-primary.png in Resources */,
+				A10000010000000000000016 /* Localizable.strings in Resources */,
+				A10000010000000000000017 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E20000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* UVK10BLEApp.swift in Sources */,
+				A10000010000000000000002 /* K10Protocol.swift in Sources */,
+				A10000010000000000000003 /* K10Memory.swift in Sources */,
+				A10000010000000000000004 /* AX25Aprs.swift in Sources */,
+				A10000010000000000000005 /* K10BleManager.swift in Sources */,
+				A10000010000000000000006 /* AprsFyiClient.swift in Sources */,
+				A10000010000000000000007 /* SatelliteEngine.swift in Sources */,
+				A10000010000000000000008 /* RadioStore.swift in Sources */,
+				A10000010000000000000009 /* BleConnectSheet.swift in Sources */,
+				A1000001000000000000000A /* MapAprsTabView.swift in Sources */,
+				A1000001000000000000000B /* SatelliteTabView.swift in Sources */,
+				A1000001000000000000000C /* RadioHomeTabView.swift in Sources */,
+				A1000001000000000000000D /* ChannelsTabView.swift in Sources */,
+				A1000001000000000000000E /* SettingsTabView.swift in Sources */,
+				A10000010000000000000011 /* AprsIsClient.swift in Sources */,
+				A10000010000000000000012 /* SatelliteDoppler.swift in Sources */,
+				A10000010000000000000013 /* K10BackupDocument.swift in Sources */,
+				A10000010000000000000014 /* RadioStoreBackup.swift in Sources */,
+				A10000010000000000000015 /* LocalizationManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		D20000010000000000000001 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B20000010000000000000001 /* zh-Hans */,
+				B20000010000000000000002 /* zh-Hant */,
+				B20000010000000000000003 /* en */,
+				B20000010000000000000004 /* fr */,
+				B20000010000000000000005 /* es */,
+				B20000010000000000000006 /* ja */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		D20000010000000000000002 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B20000010000000000000011 /* zh-Hans */,
+				B20000010000000000000012 /* zh-Hant */,
+				B20000010000000000000013 /* en */,
+				B20000010000000000000014 /* fr */,
+				B20000010000000000000015 /* es */,
+				B20000010000000000000016 /* ja */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		F20000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F20000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F20000010000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SPL832P6J9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = UVK10BLE/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "UV-K10 Pro";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haow.uvk10ble;
+				PRODUCT_NAME = "UVK10 BLE";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F20000010000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SPL832P6J9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = UVK10BLE/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "UV-K10 Pro";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haow.uvk10ble;
+				PRODUCT_NAME = "UVK10 BLE";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F10000010000000000000001 /* Build configuration list for PBXProject "UVK10BLE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F20000010000000000000001 /* Debug */,
+				F20000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10000010000000000000002 /* Build configuration list for PBXNativeTarget "UVK10BLE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F20000010000000000000003 /* Debug */,
+				F20000010000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E00000010000000000000001 /* Project object */;
+}

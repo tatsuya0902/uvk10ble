@@ -1,0 +1,3 @@
+/* fr InfoPlist.strings */
+"NSBluetoothAlwaysUsageDescription" = "Utilisé pour connecter votre radio UV-K10 Pro via Bluetooth Low Energy (BLE) pour la télémétrie, la programmation des canaux, la synchronisation et l'APRS.";
+"NSLocationWhenInUseUsageDescription" = "Utilisé pour afficher votre position sur la carte APRS, synchroniser le GPS avec la radio et calculer les passages satellites et l'effet Doppler.";

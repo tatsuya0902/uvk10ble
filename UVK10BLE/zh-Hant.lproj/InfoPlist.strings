@@ -1,0 +1,3 @@
+/* zh-Hant InfoPlist.strings */
+"NSBluetoothAlwaysUsageDescription" = "用於透過低功耗藍牙 (BLE) 連接 UV-K10 Pro 電台進行狀態監控、寫頻、設定同步與 APRS 幀收發。";
+"NSLocationWhenInUseUsageDescription" = "用於在 APRS 地圖定位、向電台同步手機座標以及計算業餘無線電衛星過境與都卜勒頻移。";
