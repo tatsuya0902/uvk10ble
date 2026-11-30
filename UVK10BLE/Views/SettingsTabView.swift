@@ -69,22 +69,30 @@ struct SettingsTabView: View {
                             Task { await store.readRadioSettings() }
                         } label: {
                             Label("读取设置", systemImage: "arrow.down.doc.fill")
-                                .frame(maxWidth: .infinity)
+                                .font(.subheadline.weight(.medium))
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.8)
+                                .frame(maxWidth: .infinity, minHeight: 28)
                         }
                         .buttonStyle(.bordered)
+                        .buttonBorderShape(.roundedRectangle(radius: 10))
                         .disabled(!store.ble.state.isConnected || store.isBusy)
 
                         Button {
                             Task { await store.writeRadioSettings() }
                         } label: {
                             Label("写入电台", systemImage: "arrow.up.doc.fill")
-                                .frame(maxWidth: .infinity)
+                                .font(.subheadline.weight(.medium))
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.8)
+                                .frame(maxWidth: .infinity, minHeight: 28)
                         }
                         .buttonStyle(.bordered)
+                        .buttonBorderShape(.roundedRectangle(radius: 10))
                         .disabled(!store.ble.state.isConnected || store.isBusy)
                     }
 
-                    HStack(spacing: 10) {
+                    HStack(spacing: 8) {
                         Button {
                             store.saveOfflineSettings()
                             exportDoc = store.makeSettingsBackupDocument()
@@ -92,31 +100,52 @@ struct SettingsTabView: View {
                             exportContentType = .json
                             showExporter = true
                         } label: {
-                            Label("备份设置", systemImage: "square.and.arrow.up")
-                                .font(.caption.weight(.medium))
-                                .frame(maxWidth: .infinity)
+                            VStack(spacing: 4) {
+                                Image(systemName: "square.and.arrow.up")
+                                    .font(.callout)
+                                Text("备份设置")
+                                    .font(.caption2.weight(.medium))
+                                    .lineLimit(1)
+                                    .minimumScaleFactor(0.72)
+                            }
+                            .frame(maxWidth: .infinity, minHeight: 42)
                         }
                         .buttonStyle(.bordered)
+                        .buttonBorderShape(.roundedRectangle(radius: 10))
 
                         Button {
                             importSettingsAndUpload = false
                             showSettingsImporter = true
                         } label: {
-                            Label("导入离线改写", systemImage: "doc.badge.gearshape")
-                                .font(.caption.weight(.medium))
-                                .frame(maxWidth: .infinity)
+                            VStack(spacing: 4) {
+                                Image(systemName: "doc.badge.gearshape")
+                                    .font(.callout)
+                                Text("导入离线改写")
+                                    .font(.caption2.weight(.medium))
+                                    .lineLimit(1)
+                                    .minimumScaleFactor(0.72)
+                            }
+                            .frame(maxWidth: .infinity, minHeight: 42)
                         }
                         .buttonStyle(.bordered)
+                        .buttonBorderShape(.roundedRectangle(radius: 10))
 
                         Button {
                             importSettingsAndUpload = true
                             showSettingsImporter = true
                         } label: {
-                            Label("文件直传", systemImage: "arrow.up.doc")
-                                .font(.caption.weight(.medium))
-                                .frame(maxWidth: .infinity)
+                            VStack(spacing: 4) {
+                                Image(systemName: "arrow.up.doc")
+                                    .font(.callout)
+                                Text("文件直传")
+                                    .font(.caption2.weight(.medium))
+                                    .lineLimit(1)
+                                    .minimumScaleFactor(0.72)
+                            }
+                            .frame(maxWidth: .infinity, minHeight: 42)
                         }
                         .buttonStyle(.bordered)
+                        .buttonBorderShape(.roundedRectangle(radius: 10))
                         .disabled(!store.ble.state.isConnected || store.isBusy)
                     }
 
@@ -338,9 +367,12 @@ struct SettingsTabView: View {
                         } label: {
                             Label("读取校准区 (4 KB)", systemImage: "shield.checkered")
                                 .font(.caption.weight(.medium))
-                                .frame(maxWidth: .infinity)
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.75)
+                                .frame(maxWidth: .infinity, minHeight: 28)
                         }
                         .buttonStyle(.bordered)
+                        .buttonBorderShape(.roundedRectangle(radius: 10))
                         .disabled(!store.ble.state.isConnected || store.isBusy)
 
                         Button {
@@ -353,9 +385,12 @@ struct SettingsTabView: View {
                         } label: {
                             Label("导出校准 .bin", systemImage: "square.and.arrow.up")
                                 .font(.caption.weight(.medium))
-                                .frame(maxWidth: .infinity)
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.75)
+                                .frame(maxWidth: .infinity, minHeight: 28)
                         }
                         .buttonStyle(.bordered)
+                        .buttonBorderShape(.roundedRectangle(radius: 10))
                         .disabled(store.calibrationBackup == nil)
                     }
                     if !store.calibrationSha256.isEmpty {

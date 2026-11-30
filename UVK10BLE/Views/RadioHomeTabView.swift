@@ -349,7 +349,7 @@ struct RadioHomeTabView: View {
                     .foregroundStyle(.blue)
             }
 
-            if let latest = store.packets.first {
+            if let latest = store.packets.first(where: { $0.direction != .net }) {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(L10n.fmt("最近：%@ (%@)", latest.source, L10n.tr(latest.type.rawValue)))
                         .font(.caption.weight(.semibold))

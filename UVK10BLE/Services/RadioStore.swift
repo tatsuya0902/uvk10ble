@@ -209,6 +209,43 @@ final class RadioStore: ObservableObject {
         ble.attemptAutoReconnect(silent: true)
         // 启动时自动连接 APRS-IS（未填呼号时以只读模式接收地图站点，连上电台后自动同步呼号升级）
         connectIgate()
+
+        #if targetEnvironment(simulator)
+        if vfoA == nil {
+            let chA = K10Channel(
+                index: 0,
+                rxFreq10Hz: 14_480_000,
+                txOffset10Hz: 0,
+                offsetDir: .none,
+                txPower: .medium,
+                bandwidth: .wide,
+                modulation: .fm,
+                stepIndex: 4,
+                rxCtcssTenths: 0,
+                txCtcssTenths: 0,
+                name: "APRS",
+                rawBytes: Data(repeating: 0, count: K10MemoryMap.channelRecordSize)
+            )
+            vfoA = VfoLiveState(isVfoMode: false, screenSlot: 0, channel: chA)
+        }
+        if vfoB == nil {
+            let chB = K10Channel(
+                index: 5,
+                rxFreq10Hz: 43_782_500,
+                txOffset10Hz: 0,
+                offsetDir: .none,
+                txPower: .medium,
+                bandwidth: .wide,
+                modulation: .fm,
+                stepIndex: 4,
+                rxCtcssTenths: 0,
+                txCtcssTenths: 0,
+                name: "",
+                rawBytes: Data(repeating: 0, count: K10MemoryMap.channelRecordSize)
+            )
+            vfoB = VfoLiveState(isVfoMode: true, screenSlot: 1004, channel: chB)
+        }
+        #endif
     }
 
     func appendLog(_ text: String) {
