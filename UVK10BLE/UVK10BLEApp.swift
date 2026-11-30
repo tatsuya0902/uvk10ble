@@ -81,6 +81,7 @@ struct MainTabView: View {
                     }
                     .tag(AppTab.settings)
             }
+            .id(loc.language)
         }
         .task {
             store.startUp()
