@@ -67,7 +67,8 @@ jobs:
             -derivedDataPath build/DerivedData \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGN_IDENTITY=""
+            CODE_SIGN_IDENTITY="" \
+            IPHONEOS_DEPLOYMENT_TARGET=16.0
 
       # アプリ本体・リリース説明・IPA のファイル名の3か所へ同じ版番号を入れて、
       # 「何を入れたか」が見分けられるようにする。
